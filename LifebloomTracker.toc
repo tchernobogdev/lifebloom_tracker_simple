@@ -1,0 +1,7 @@
+## Interface: 120000
+## Title: Lifebloom Tracker
+## Notes: Sound alert when Lifebloom is about to expire
+## Version: 1.0
+## SavedVariables: LBT_Settings
+
+LifebloomTracker.lua
